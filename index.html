@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Señal en la Oscuridad - Aventura Espacial</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="scanlines"></div>
+  <div class="crt-effect">
+    <div class="game-container">
+      <!-- Pantalla de título -->
+      <div id="title-screen" class="screen active">
+        <div class="title-content">
+          <div class="stars"></div>
+          <h1 class="game-title">SEÑAL EN LA<br>OSCURIDAD</h1>
+          <p class="subtitle">UNA AVENTURA ESPACIAL</p>
+          <div class="pixel-spaceship">
+            <pre>
+     /\
+    /  \
+   |    |
+   |    |
+  /|    |\
+ / |    | \
+|  |    |  |
+|  |____|  |
+ \   /\   /
+  \_/  \_/
+   ||  ||
+   ||  ||
+  _||__||_
+ |________|
+            </pre>
+          </div>
+          <button id="start-btn" class="pixel-btn blink">
+            PRESIONA PARA COMENZAR
+          </button>
+          <p class="credits">© 2387 GALACTIC GAMES</p>
+        </div>
+      </div>
+
+      <!-- Pantalla del juego -->
+      <div id="game-screen" class="screen">
+        <header class="game-header">
+          <span class="header-title">HELIOS IV</span>
+          <span class="header-status">SISTEMA: ACTIVO</span>
+        </header>
+        
+        <div class="scene-container">
+          <div class="image-frame">
+            <div class="corner tl"></div>
+            <div class="corner tr"></div>
+            <div class="corner bl"></div>
+            <div class="corner br"></div>
+            <img id="scene-image" src="" alt="Escena">
+            <div class="image-scanline"></div>
+          </div>
+          
+          <div class="text-container">
+            <h2 id="scene-title" class="scene-title"></h2>
+            <div id="scene-text" class="scene-text"></div>
+          </div>
+          
+          <div id="choices-container" class="choices-container"></div>
+          
+          <div id="ending-container" class="ending-container hidden">
+            <p id="ending-label" class="ending-label"></p>
+            <button id="restart-btn" class="pixel-btn">
+              JUGAR DE NUEVO
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

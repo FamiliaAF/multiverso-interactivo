@@ -1,0 +1,74 @@
+{
+  "story": {
+    "title": "Señal en la Oscuridad",
+    "start": "scene_1",
+    "scenes": {
+      "scene_1": {
+        "id": "scene_1",
+        "title": "Señal Detectada",
+        "text": "El año es 2387. Eres la comandante Aria Voss, al mando de la nave exploradora *Helios IV* en las afueras del sistema Kepler-452. De repente, los sensores emiten una alerta: una señal de radio repetitiva proviene de una nave desconocida que se acerca lentamente. Ninguna base de datos del consorcio galáctico la reconoce. La tripulación te mira en silencio, esperando tu decisión.",
+        "image": "./images/escena01.jpg",
+        "choices": [
+          { "text": "📡 Responder la señal", "next": "scene_2a" },
+          { "text": "🚀 Ignorarla y acelerar", "next": "scene_2b" }
+        ]
+      },
+      "scene_2a": {
+        "id": "scene_2a",
+        "title": "Primer Contacto",
+        "text": "Envías una respuesta usando el protocolo universal de comunicación. Unos minutos después, la nave alienígena se detiene y proyecta un holograma frente al *Helios IV*: una criatura bioluminiscente de tres metros con ojos como estrellas. Su voz llega a través del traductor automático: *'Hemos viajado 4.000 años buscando seres racionales. ¿Desean conocer el universo tal como realmente es?'* El silencio en el puente de mando es absoluto.",
+        "image": "./images/escena02.jpg",
+        "choices": [
+          { "text": "🛸 Abordar su nave", "next": "scene_3a" },
+          { "text": "⚠️ Retirarse con cautela", "next": "scene_3b" }
+        ]
+      },
+      "scene_2b": {
+        "id": "scene_2b",
+        "title": "Huida a Máxima Potencia",
+        "text": "Ordenas activar los propulsores de curvatura al 140%. El *Helios IV* rompe la barrera de velocidad sublumínica y se adentra en la nebulosa Cygnus para perder al extraño. Durante horas no hay señal de persecución. Pero al salir de la nebulosa, los sistemas de navegación están corruptos: no saben dónde están. El único rastro de comunicación disponible es una frecuencia de emergencia… y una segunda señal, esta vez humana, parpadeando desde una coordenada desconocida.",
+        "image": "./images/escena03.jpg",
+        "choices": [
+          { "text": "🌌 Adentrarse más en la nebulosa", "next": "scene_3c" },
+          { "text": "📻 Responder la señal humana", "next": "scene_3d" }
+        ]
+      },
+      "scene_3a": {
+        "id": "scene_3a",
+        "title": "La Gran Alianza",
+        "text": "Cruzas el umbral hacia su nave con solo dos tripulantes. El interior es una sinfonía de luz y geometría que desafía la física. El ser te muestra mapas de miles de civilizaciones interconectadas en lo que llaman el *Tejido Galáctico*: una red de conocimiento compartido que une a las especies más avanzadas del universo. Te ofrecen el acceso para la humanidad. Con manos temblorosas, firmas el tratado de adhesión. Al regresar al *Helios IV*, tu tripulación te recibe con lágrimas en los ojos: acabas de cambiar la historia de la especie humana para siempre. 🏆",
+        "image": "./images/escena04.jpg",
+        "choices": [],
+        "ending": "victoria",
+        "ending_label": "¡FINAL VICTORIA — Gran Alianza!"
+      },
+      "scene_3b": {
+        "id": "scene_3b",
+        "title": "La Trampa Mortal",
+        "text": "Decides alejarte con cautela, pero la nave alienígena no lo permite: un campo de contención electromagnética inmoviliza al *Helios IV* por completo. El holograma vuelve a aparecer, pero esta vez la voz es fría: *'Observábamos si elegirían el diálogo o el miedo. Eligieron el miedo. Serán catalogados como especie no apta para el Tejido.'* En segundos, una luz azul lo envuelve todo. Cuando despierta, estás sola en una celda de cristal en un planeta que ningún humano ha visto jamás. Tal vez algún día alguien te encuentre. 💀",
+        "image": "./images/escena05.jpg",
+        "choices": [],
+        "ending": "derrota",
+        "ending_label": "FINAL DERROTA — Catalogada como amenaza"
+      },
+      "scene_3c": {
+        "id": "scene_3c",
+        "title": "Perdidos en la Nebulosa",
+        "text": "La navegación falla completamente dentro de la densa nube de gas ionizado. El *Helios IV* flota a la deriva. Semanas pasan. Los recursos se agotan lentamente. Pero algo extraño ocurre: la nebulosa misma parece estar viva. Patrones de luz se repiten, los sensores captan estructuras que no deberían existir de forma natural. Tu científica jefe lo dice en voz baja: *'Comandante… creo que estamos dentro de un organismo.'* La señal alienígena original sigue sonando, cada vez más cerca. ¿Es una advertencia… o una invitación? ❓",
+        "image": "./images/escena06.jpg",
+        "choices": [],
+        "ending": "misterio",
+        "ending_label": "FINAL ABIERTO — El misterio continúa..."
+      },
+      "scene_3d": {
+        "id": "scene_3d",
+        "title": "La Flota de Rescate",
+        "text": "Respondes la señal humana. Es la voz del almirante Chen de la *Flota de Vanguardia*: llevan tres semanas rastreando al *Helios IV* tras perder contacto. La flota de rescate emerge de la nebulosa en formación: cinco naves de guerra galáctica con los colores de la Federación Terrestre. Cuando el transporter te teletransporta al navío principal, Chen te da un abrazo. Pero en su mirada hay algo más: *'Aria… tenemos que hablar de esa señal que recibiste. No eres la primera.'* La aventura acaba de comenzar. 🚀",
+        "image": "./images/escena07.jpg",
+        "choices": [],
+        "ending": "salvacion",
+        "ending_label": "FINAL SALVACIÓN — El inicio de algo mayor"
+      }
+    }
+  }
+}
